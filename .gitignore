@@ -1,0 +1,27 @@
+# Python 仮想環境
+venv/
+.venv/
+env/
+
+# Python キャッシュ・コンパイル済みファイル
+__pycache__/
+*.pyc
+*.pyo
+
+# pytest のキャッシュ
+.pytest_cache/
+
+# パッケージ配布関連(使わなくても入れておいて損なし)
+*.egg-info/
+build/
+dist/
+
+# エディタ/OSの自動生成ファイル
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# 環境変数ファイル(秘密情報が入りがち)
+.env
+.env.local
